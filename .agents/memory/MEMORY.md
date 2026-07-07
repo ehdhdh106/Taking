@@ -1,0 +1,1 @@
+- [Expo Router Link asChild crash on web](expo-router-link-aschild-web-crash.md) — `<Link asChild><Text/></Link>` throws CSSStyleDeclaration TypeError and triggers ErrorBoundary on web; use Link's own `style` prop instead.
